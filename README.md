@@ -1,92 +1,65 @@
-# C++ Data Structures and Algorithms
+# C++ Data Structures & Algorithms
 
-This repository contains my Data Structures and Algorithms (DSA) practice programs written in C++ as part of my BS Computer Science studies.
+A collection of C++ programs and practice exercises developed while studying Data Structures and Algorithms in a BS Computer Science program.
 
-## 📚 Topics Covered
+The repository covers core data structures, searching techniques, and graph traversal. Each program can be explored independently, and the graph project includes a CMake build and automated checks.
 
-### 1. Arrays
-- [x] Dynamic Array
+## Topics
 
-### 2. Linked Lists
-- [x] Singly Linked List
-- [x] Doubly Linked List
-- [x] Insertion at Start
-- [x] Insertion at End
-- [x] Insertion at Specific Position
-- [x] Deletion at Start
-- [x] Deletion at End
-- [x] Deletion at Specific Position
+| Topic | Implementations |
+|---|---|
+| Arrays | [Dynamic array](dynamic-array-sum-average.cpp), [2D dynamic array](2D-dynamic-array.cpp) |
+| Linked lists | [Singly linked list](Linked_List.cpp), [insertion](Insertion_Linked_List.cpp), [deletion](Single_Linked_List_Deletion.cpp), [doubly linked list insertion](Doubly_Linked_list_Insertion.cpp), [deletion](Doubly%20Linked%20List%20%E2%80%94%20Deletion.cpp) |
+| Searching | [Linear search](Linear_Search.cpp), [binary search](Binary_Search.cpp) |
+| Stacks | [Array implementation](Stack_Using%20Array.cpp), [linked list implementation](Stack_Using%20Linked%20List.cpp) |
+| Queues | [Array queue](Queue_Using%20Array.cpp), [circular queue](Circular_Queue_Array.cpp), [linked list circular queue](Circular%20Queue%20Using%20Linked%20List.cpp) |
+| Trees | [Binary tree using an array](Binary%20Tree%20Using%20Array.cpp), [binary tree using linked nodes](Binary%20tree_LinkedList.cpp), [BST](BST%20Multiple%20Node.cpp) |
+| Graphs | [Graph project](graph-dsa/README.md) — adjacency list, BFS and DFS |
 
-### 3. Searching Algorithms
-- [x] Linear Search
-- [x] Binary Search
+## Graph project
 
-### 4. Sorting Algorithms
-- [ ] Bubble Sort
-- [ ] Selection Sort
-- [ ] Insertion Sort
-- [ ] Merge Sort
-- [ ] Quick Sort
+The [graph-dsa](graph-dsa/) folder contains a reusable C++17 unweighted graph supporting directed and undirected edges.
 
-## 🚀 Upcoming Topics
+- Breadth-first search using a queue
+- Depth-first search using an explicit stack
+- Vertex validation, example program and automated tests
+- CMake configuration and complexity notes
 
-### 5. Stack
-- [ ] Push
-- [ ] Pop
-- [ ] Peek
-- [ ] Display
+## Getting started
 
-### 6. Queue
-- [ ] Enqueue
-- [ ] Dequeue
-- [ ] Front
-- [ ] Display
-- [ ] Circular Queue
+You will need a C++ compiler. To compile an individual program from the repository root, replace the filename in this example:
 
-### 7. Trees
-- [ ] Binary Tree
-- [ ] Binary Search Tree (BST)
-- [ ] Inorder Traversal
-- [ ] Preorder Traversal
-- [ ] Postorder Traversal
+```sh
+g++ -std=c++17 "Linear_Search.cpp" -o linear_search
+```
 
-### 8. Graphs
-- [ ] Adjacency Matrix
-- [ ] Adjacency List
-- [ ] Breadth-First Search (BFS)
-- [ ] Depth-First Search (DFS)
+For the graph project, install CMake 3.16 or newer and run:
 
-## 🎯 Goals
+```sh
+cmake -S graph-dsa -B build
+cmake --build build --config Release
+ctest --test-dir build -C Release --output-on-failure
+```
 
-- Understand data structures and algorithms.
-- Improve problem-solving skills.
-- Master pointers and memory management in C++.
-- Analyze time and space complexity.
-- Write clean, readable, and reusable C++ code.
-- Build a strong foundation for technical interviews.
+See the [graph README](graph-dsa/README.md) for demo commands and expected output.
 
-## 💻 Programming Language
+## Learning roadmap
 
-- **C++**
+- [x] Arrays and linked lists
+- [x] Linear and binary search
+- [x] Stack and queue implementations
+- [x] Binary trees and binary search trees
+- [x] Graph adjacency lists, BFS and DFS
+- [ ] Adjacency matrix implementation
+- [ ] Sorting implementations: bubble, selection, insertion, merge and quick sort
 
-## 📈 Progress
+## Study goals
 
-This repository is a work in progress. I will regularly add new implementations as I learn and practice DSA concepts.
+- Understand how each structure stores and accesses data.
+- Practice pointers, node manipulation and memory management.
+- Compare time and space complexity across operations.
+- Build confidence explaining algorithms and tracing code during lab viva sessions.
 
-- [x] Arrays
-- [x] Linked Lists
-- [x] Searching Algorithms
-- [ ] Basic Sorting Algorithms
-- [ ] Advanced Sorting Algorithms
-- [ ] Stack
-- [ ] Queue
-- [ ] Trees
-- [ ] Graphs
+## Feedback
 
-## 🤝 Contributions
-
-Suggestions, improvements, and feedback are welcome.
-
-## ⭐ Support
-
-If you find this repository helpful, consider giving it a star.
+Suggestions and improvements are welcome through GitHub issues or pull requests.
